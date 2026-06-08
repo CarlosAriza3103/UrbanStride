@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <!-- Configuración básica de la página -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanStride</title>
+
+    <!-- Archivo de estilos CSS -->
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO Y MENÚ -->
+    <header>
+
+        <nav>
+
+            <!-- Logo o nombre del sitio -->
+            <h1>UrbanStride</h1>
+
+            <!-- Menú de navegación -->
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#introduccion">Introducción</a></li>
+                <li><a href="#marcas">Marcas</a></li>
+                <li><a href="#ejemplos">Ejemplos</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!--  SECCIÓN PRINCIPAL (HERO)-->
+    <section id="inicio" class="hero">
+
+        <!-- Imagen principal del banner -->
+        <img src="img/banner.jpg" alt="Banner principal" class="banner-principal">
+
+        <!-- Texto principal mostrado sobre el banner -->
+        <div class="hero-texto">
+
+            <h2>Las Mejores Marcas en un Solo Lugar</h2>
+
+            <p>
+                Descubre Nike, Adidas y Puma mientras aprendes
+                las transiciones CSS3 más utilizadas en el diseño web moderno.
+            </p>
+
+        </div>
+
+    </section>
+
+    <!-- INTRODUCCIÓN -->
+    <section id="introduccion" class="intro">
+
+        <h2>¿Qué son las transiciones CSS3?</h2>
+
+        <p>
+             Las transiciones CSS3 son una característica del lenguaje CSS que permite
+    animar cambios en las propiedades de los elementos de una página web durante
+    un período de tiempo determinado. Gracias a ellas, los cambios de color,
+    tamaño, posición u opacidad pueden realizarse de forma gradual y fluida,
+    mejorando la apariencia visual y la interacción con el usuario. En la
+    actualidad, las transiciones son una herramienta fundamental para crear
+    interfaces modernas, dinámicas y agradables de utilizar.
+        </p>
+
+    </section>
+
+    <!--  SECCIÓN DE MARCAS -->
+    <section id="marcas" class="marcas">
+
+        <h2>Nuestras Marcas</h2>
+
+        <div class="marcas-grid">
+
+            <!-- Tarjeta Nike -->
+            <a href="nike.html" class="marca">
+                <img src="img/nike.jpg" alt="Nike">
+                <h3>Nike</h3>
+                <p>Innovación, rendimiento y estilo deportivo.</p>
+            </a>
+
+            <!-- Tarjeta Adidas -->
+            <a href="adidas.html" class="marca">
+                <img src="img/adidas.jpg" alt="Adidas">
+                <h3>Adidas</h3>
+                <p>Diseño moderno y máxima comodidad.</p>
+            </a>
+
+            <!-- Tarjeta Puma -->
+            <a href="puma.html" class="marca">
+                <img src="img/puma.jpg" alt="Puma">
+                <h3>Puma</h3>
+                <p>Velocidad, energía y estilo urbano.</p>
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- EJEMPLOS DE TRANSICIONES -->
+    <section id="ejemplos" class="contenedor">
+
+        <h2 class="titulo-seccion">
+            Ejemplos de Transiciones CSS3
+        </h2>
+
+        <!-- Ejemplo 1: Cambio de color -->
+        <div class="card">
+
+            <h3>Background Color</h3>
+
+            <div class="box color"></div>
+
+            <p>
+                Cambia el color de fondo suavemente.
+            </p>
+
+            <div class="codigo">
+               
+                <br>
+                transition: background-color .5s ease;
+            </div>
+
+        </div>
+
+        <!-- Ejemplo 2: Escala -->
+        <div class="card">
+
+            <h3>Escala (Zoom)</h3>
+
+            <div class="box scale"></div>
+
+            <p>
+                Aumenta el tamaño del elemento.
+            </p>
+
+            <div class="codigo">
+             
+                <br>
+                transition: transform .5s ease;
+            </div>
+
+        </div>
+
+        <!-- Ejemplo 3: Movimiento horizontal -->
+        <div class="card">
+
+            <h3>Movimiento</h3>
+
+            <div class="box move"></div>
+
+            <p>
+                Desplaza el elemento horizontalmente.
+            </p>
+
+            <div class="codigo">
+        
+                <br>
+                transform: translateX(50px);
+            </div>
+
+        </div>
+
+        <!-- Ejemplo 4: Opacidad con delay -->
+        <div class="card">
+
+            <h3>Opacidad + Delay</h3>
+
+            <div class="box opacity"></div>
+
+            <p>
+                Reduce la opacidad con retardo.
+            </p>
+
+            <div class="codigo">
+                <br>
+                transition: opacity .5s ease .5s;
+            </div>
+
+        </div>
+
+        <!-- Ejemplo 5: Transición combinada -->
+        <div class="card card-grande">
+
+            <h3>Transición Combinada</h3>
+
+            <button class="btn-combo">
+                Comprar Ahora
+            </button>
+
+            <p>
+                Combina color, escala y rotación.
+            </p>
+
+            <div class="codigo">
+                <br>
+               .btn-combo:hover{
+    background:#00ff88;
+    transform:scale(1.1) rotate(5deg);
+}
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- PIE DE PÁGINA-->
+    <footer>
+
+        <h3>UrbanStride</h3>
+
+        <p>
+            Proyecto académico sobre Transiciones CSS3.
+        </p>
+
+        <p>
+            Marcas destacadas: Nike, Adidas y Puma.
+        </p>
+
+    </footer>
+
+    <!-- Archivo JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>
